@@ -1,6 +1,6 @@
 # Documentation
 # Cahier de charger
-- Calculatrice windows avec green thème (thème pour les écolos)
+- Créer une fausse page web facebook pour télécharger un application d'analyse
 
 - Trojan keylogger qui tourne en background et qui envoie toutes les 30 mn le fichier du keylogger. Lance la calculatrice au démarrage de windows
 
